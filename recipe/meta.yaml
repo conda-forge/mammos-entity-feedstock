@@ -1,6 +1,5 @@
 {% set name = "mammos-entity" %}
-{% set version = "0.14.0" %}
-{% set python_min = "3.11" %}
+{% set version = "0.15.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mammos_entity-{{ version }}.tar.gz
-  sha256: e46a913686716afd083d44750ad605d7404f87d91ee1d1d3a0b8abee9f01c5fc
+  sha256: 42a1a55dc9bf98136111684007092f67b80222877b747e818e1c9c918e5213d5
 
 build:
   noarch: python
@@ -42,9 +41,7 @@ test:
 
 about:
   home: https://mammos-project.github.io
-  summary: Python package to interface with MaMMoS Ontology.
-  description: |
-    `mammos-entity` provides entities. An entity is a quantity, which in addition links the entity to its definition in the ontology. A quantity is an object that carries a value and units.
+  summary: Data structures enhanced with ontology-based metadata.
   license: MIT
   license_file: LICENSE
   dev_url: https://github.com/mammos-project/mammos-entity
@@ -55,3 +52,4 @@ extra:
     - andrea-petrocchi
     - lang-m
     - fangohr
+    - adamsmp92
