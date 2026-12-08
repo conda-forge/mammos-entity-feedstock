@@ -7,14 +7,11 @@ Home: https://mammos-project.github.io
 
 Package license: MIT
 
-Summary: Python package to interface with MaMMoS Ontology.
+Summary: Data structures enhanced with ontology-based metadata.
 
 Development: https://github.com/mammos-project/mammos-entity
 
 Documentation: https://mammos-project.github.io/mammos
-
-`mammos-entity` provides entities. An entity is a quantity, which in addition links the entity to its definition in the ontology. A quantity is an object that carries a value and units.
-
 
 Current build status
 ====================
