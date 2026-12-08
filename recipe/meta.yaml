@@ -1,6 +1,5 @@
 {% set name = "mammos-entity" %}
 {% set version = "0.15.0" %}
-{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
@@ -55,3 +54,4 @@ extra:
     - andrea-petrocchi
     - lang-m
     - fangohr
+    - adamsmp92
