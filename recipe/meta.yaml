@@ -1,5 +1,5 @@
 {% set name = "mammos-entity" %}
-{% set version = "0.15.0" %}
+{% set version = "0.16.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mammos_entity-{{ version }}.tar.gz
-  sha256: 42a1a55dc9bf98136111684007092f67b80222877b747e818e1c9c918e5213d5
+  sha256: 86df1f94aece9d2c99d424152e44f0bbec1bc4791c45d4942250f048ab32aec5
 
 build:
   noarch: python
